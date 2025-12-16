@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(135deg,#2563eb,#22c55e);
+display:flex;
+align-items:center;
+justify-content:center;
+height:100vh
+}
+.box{
+background:#ffffff;
+padding:40px;
+border-radius:12px;
+width:320px;
+box-shadow:0 10px 25px rgba(0,0,0,.15)
+}
+h2{text-align:center;color:#2563eb}
+input,button{width:100%;padding:12px;margin:10px 0}
+button{
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:6px;
+font-weight:600;
+cursor:pointer
+}
+button:hover{background:#1d4ed8}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>System Login</h2>
+<input placeholder="Username">
+<input type="password" placeholder="Password">
+<button onclick="location.href='dashboard.html'">Login</button>
+</div>
+
+</body>
+</html>
